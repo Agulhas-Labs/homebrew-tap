@@ -13,10 +13,10 @@
 # manager does to you. `swift-sure install` is that explicit command: it finds Claude Code, Cursor and Codex
 # and sets swift-sure up in the ones you accept.
 class SwiftSure < Formula
-  desc "Swift code index and truthful build/test runner for AI coding agents"
+  desc "Truthful build and test output and a Swift code index for AI coding agents"
   homepage "https://github.com/Agulhas-Labs/swift-sure"
-  url "https://github.com/Agulhas-Labs/swift-sure/releases/download/v0.4.5/swift-sure-0.4.5-80c45b6c-arm64.tar.gz"
-  sha256 "834a7e20ca0e256cfd0c4883a69a3ef5de047f8b730bd65823e37a28d73b60b9"
+  url "https://github.com/Agulhas-Labs/swift-sure/releases/download/v0.4.6/swift-sure-0.4.6-64c200c2-arm64.tar.gz"
+  sha256 "26e6d42139a2556055f8c93c49a73950a477c76dd36bf8f40da46a7c65aef133"
   license "Apache-2.0"
 
   depends_on arch: :arm64
