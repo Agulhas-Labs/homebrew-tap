@@ -10,8 +10,8 @@
 class Simwalk < Formula
   desc "Deterministic UI walks of a running iOS app, as resolved observations"
   homepage "https://github.com/Agulhas-Labs/simwalk"
-  url "https://github.com/Agulhas-Labs/simwalk/releases/download/v0.1.8/simwalk-0.1.8-e77f6953-arm64.tar.gz"
-  sha256 "4c514dd43c162bc831abedb35a00b17df5d7be478a7c61af7405422893bfbd44"
+  url "https://github.com/Agulhas-Labs/simwalk/releases/download/v0.1.9/simwalk-0.1.9-788d176a-arm64.tar.gz"
+  sha256 "47532c22efa0343b75eec9e22a24e41a240ec54e2e5a550d7f4cec414a12141f"
   license "Apache-2.0"
 
   depends_on xcode: ["27.0", :build]
