@@ -15,8 +15,8 @@
 class SwiftSure < Formula
   desc "Truthful build and test output and a Swift code index for AI coding agents"
   homepage "https://github.com/Agulhas-Labs/swift-sure"
-  url "https://github.com/Agulhas-Labs/swift-sure/releases/download/v0.4.6/swift-sure-0.4.6-64c200c2-arm64.tar.gz"
-  sha256 "26e6d42139a2556055f8c93c49a73950a477c76dd36bf8f40da46a7c65aef133"
+  url "https://github.com/Agulhas-Labs/swift-sure/releases/download/v0.4.7/swift-sure-0.4.7-f971c2e0-arm64.tar.gz"
+  sha256 "bf0b9377e935526fe1a4a9ee67a72539094ba29fd0312ed0ff12e87277a8163b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
